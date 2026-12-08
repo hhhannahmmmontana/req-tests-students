@@ -3,6 +3,7 @@
 **Дата:** 8 декабря 2026 года  
 **Стенд:** [TestBoard](https://testboard.avito.com/)  
 **Решение по сообщённым итоговым результатам:** рекомендовать выпуск функции.
+**Результат ручных проверок:** https://docs.google.com/document/d/16MHSvVDMF0AE-6b1-tzhJWcuwHz9UlYOQN_ITIb7yVU/edit?tab=t.0#heading=h.hiwxqrq1mpol
 
 ## Основание и материалы
 
