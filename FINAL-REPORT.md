@@ -3,7 +3,6 @@
 **Дата:** 8 декабря 2026 года  
 **Стенд:** [TestBoard](https://testboard.avito.com/)  
 **Решение по сообщённым итоговым результатам:** рекомендовать выпуск функции.
-**Результат ручных проверок:** https://docs.google.com/document/d/16MHSvVDMF0AE-6b1-tzhJWcuwHz9UlYOQN_ITIb7yVU/edit?tab=t.0#heading=h.hiwxqrq1mpol
 
 ## Основание и материалы
 
@@ -12,6 +11,7 @@
 - [UI-автотесты](https://github.com/hhhannahmmmontana/web-tests-student/commit/89f0501d7d44fae84b8eae2609c09883542b0185).
 - [API-автотесты](https://github.com/hhhannahmmmontana/api-tests-student/commit/bcb124a2917518b9cb743fb745554fda79956b0f) и [доработка после ревью](https://github.com/hhhannahmmmontana/api-tests-student/commit/e652e3f04e02dffc86bfe9f8d2d490e6e15134c7).
 - [Протокол ранних API-прогонов](https://github.com/hhhannahmmmontana/api-tests-student/blob/main/docs/API-results.md).
+- [Результат ручных проверок](https://docs.google.com/document/d/16MHSvVDMF0AE-6b1-tzhJWcuwHz9UlYOQN_ITIb7yVU/edit?tab=t.0#heading=h.hiwxqrq1mpol).
 
 ## Ручные проверки
 
